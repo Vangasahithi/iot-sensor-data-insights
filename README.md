@@ -20,25 +20,25 @@ The dataset contains 500 simulated sensor readings with:
 - Temperature status
 
 > **Note:** The dataset is synthetic and was created for portfolio and educational purposes. It does not represent data collected from a real deployed IoT device.
-
 ## Tools & Technologies
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
+- Power BI
 - Exploratory Data Analysis
 - IoT Sensor Data
-
 ## Analysis Performed
 
-- Inspected dataset structure and data types
-- Checked for missing values
+- Inspected and validated IoT sensor data using Python and Pandas
+- Checked for missing values and data quality issues
 - Calculated descriptive statistics
-- Analyzed temperature trends
-- Calculated motion detection frequency
-- Examined battery levels
+- Analyzed temperature, humidity, sound, motion, and battery trends
 - Identified potential temperature anomalies using the IQR method
+- Created visualizations using Matplotlib
+- Built a Power BI dashboard to present sensor trends and performance insights
+
 
 ## Key Results
 
